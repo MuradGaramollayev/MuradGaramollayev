@@ -17,7 +17,7 @@ I am looking for a master's programme in cybersecurity with research on cyber-ph
 
 | Project | What it does |
 |---|---|
-| [geoshield](https://github.com/MuradGaramollayev/geoshield) | Turns open threat feeds into an explainable risk score per country |
+| GeoShield (private repository) | Turns open threat feeds into an explainable risk score per country |
 | [mars-dtn-secure-routing](https://github.com/MuradGaramollayev/mars-dtn-secure-routing) | Simulates priority routing and bundle protection for a Mars network (IAC 2026 paper) |
 | [gnss-spoofing-detection](https://github.com/MuradGaramollayev/gnss-spoofing-detection) | Detects false GNSS positions with inertial sensors |
 | [wearable-icp-closed-loop-security](https://github.com/MuradGaramollayev/wearable-icp-closed-loop-security) | Models a closed control loop and protects its sensor link (IAC 2026 paper) |
@@ -36,6 +36,8 @@ I am looking for a master's programme in cybersecurity with research on cyber-ph
 
 **ASOIU, SABAH Groups**, BSc Mechatronics and Robotics Engineering, Sep 2023 to Jun 2027 (expected). GPA 92.86/100.
 
+Bachelor's thesis in progress, Spring 2027: a low-cost SCARA robot that stays safe when its commands or sensors are attacked.
+
 ## Publications
 
 1. *Development of a Device for Regulating Sleep and Circadian Rhythm in Microgravity.* IAC 2025, Sydney. Lead author. [doi:10.52202/083074-0079](https://doi.org/10.52202/083074-0079) (Scopus)
@@ -51,6 +53,7 @@ I am looking for a master's programme in cybersecurity with research on cyber-ph
 - 1st place, Qarabag Hackathon and Agro Hackathon 2026
 - 3rd place and Bronze Medal, YUNEX innovation competition
 - 2nd place, regional CTF competition, 2026
+- Semifinalist, TEKNOFEST 2026 Oncology 3T Competition, with Team KHAZAR (project OncoTwin-AI)
 - Finalist: NASA Space Apps Challenge 2026, IDDA-Tenity, SABAH.HUB, COP29 "Digital Market"
 - Participant, ICPC regional contests, 2024 and 2025
 
